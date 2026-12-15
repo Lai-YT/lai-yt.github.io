@@ -85,8 +85,8 @@ An \textit{LLVM}-based compiler framework for GPU memory-layout optimization.
 
 A C compiler targeting \textit{QBE} and \textit{LLVM} IR.
 \begin{itemize}[noitemsep, topsep=0pt, partopsep=0pt, parsep=0pt, leftmargin=*]
-    \item Implemented key C features, including functions, arrays, pointers, loops, conditionals, structs, and unions.
-    \item Developed the frontend using \textit{Flex}/\textit{Bison}, with custom AST data structures, a symbol table, scope management, and type checking; delegated backend code generation to QBE/LLVM.
+    \item Implemented core C language features, including functions, arrays, pointers, control flow, structs, and unions.
+    \item Built a recursive-descent parser and compiler frontend with custom AST, symbol table, scope management, and type checking; integrated QBE and LLVM IR as code-generation backends.
 \end{itemize}
 
 \vspace{6pt}
